@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edge of Ice — Team Tutberidze and Georgian Figure Skating</title>
+  <meta name="description" content="An interactive story about Eteri Tutberidze's team and the Georgian figure skating team.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="#top" class="brand">EDGE OF <em>ICE</em></a>
+  <nav class="chapter-nav" aria-label="Chapters">
+    <a href="#hero" data-chapter="hero">Intro</a>
+    <a href="#eteri" data-chapter="eteri">Eteri</a>
+    <a href="#sasha" data-chapter="sasha">Sasha</a>
+    <a href="#duo" data-chapter="duo">Pair</a>
+    <a href="#timeline" data-chapter="timeline">Timeline</a>
+    <a href="#map" data-chapter="map">Map</a>
+    <a href="#ending" data-chapter="ending">End</a>
+  </nav>
+  <div class="header-tools">
+    <span class="percent" id="percent">0%</span>
+    <button class="icon-btn" id="soundToggle" aria-pressed="false" aria-label="Toggle ambient sound">♪ Off</button>
+    <button class="icon-btn" id="toTop" aria-label="Scroll to top">↑</button>
+  </div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+</header>
+
+<main class="story" id="top">
+
+  <!-- SCENE 01: HERO -->
+  <section class="hero" id="hero" data-chapter="hero">
+    <div class="media hero-media">
+      <img id="heroImg" src="https://unsplash.com/photos/jlKu5qub8dw/download?force=true&w=1920" alt="A figure skater performing on the ice" decoding="async">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="label">Feature · Figure Skating</p>
+      <h1 class="hero-title"><span>Edge</span> <span>of Ice</span></h1>
+      <p class="lead">Behind every jump are a thousand early mornings. A story about Eteri Tutberidze's team, and about the skaters who carry Georgia's name onto the ice.</p>
+      <p class="byline">Interactive feature · A design prototype</p>
+    </div>
+    <div class="scroll-hint" aria-hidden="true"><span>Scroll</span><i></i></div>
+  </section>
+
+  <!-- SCENE 02: PINNED STORYTELLING -->
+  <section class="chapter" id="season">
+    <div class="chapter-head">
+      <p class="label">Chapter I</p>
+      <h2 class="big-title">Before the lights go up</h2>
+    </div>
+    <div class="sticky-wrap">
+      <div class="sticky-visual">
+        <figure class="visual is-active" data-step="0"><img src="https://unsplash.com/photos/-ofOCf-jen4/download?force=true&w=1600" alt="An empty indoor ice rink" loading="lazy" decoding="async"></figure>
+        <figure class="visual" data-step="1"><img src="https://unsplash.com/photos/WEfBjlrhwcs/download?force=true&w=1600" alt="Skates on the ice of a rink" loading="lazy" decoding="async"></figure>
+        <figure class="visual" data-step="2"><img src="https://unsplash.com/photos/tsL3AjezdAI/download?force=true&w=1600" alt="A skater gliding across the ice" loading="lazy" decoding="async"></figure>
+        <figure class="visual" data-step="3"><img class="top" src="eteri2.jpg" alt="Eteri Tutberidze watching her skaters" loading="lazy" decoding="async"></figure>
+      </div>
+      <div class="steps">
+        <article class="step is-active" data-step="0">
+          <h3>6 a.m.</h3>
+          <p>The ice has just been resurfaced. It is a perfect, silent mirror. In a few minutes the first blades will cut it open and the day will begin.</p>
+        </article>
+        <article class="step" data-step="1">
+          <h3>The warm-up</h3>
+          <p>Stretching, edges, crossovers. Nothing is spectacular yet. This is where a jump is built: in thousands of small, repeated movements.</p>
+        </article>
+        <article class="step" data-step="2">
+          <h3>The jump</h3>
+          <p>One second in the air, three or four rotations, and a landing on a blade only a few millimetres wide. Everything the skater has trained comes down to this moment.</p>
+        </article>
+        <article class="step" data-step="3">
+          <h3>The coach's eye</h3>
+          <p>At the boards, a coach sees what the audience never will: a late arm, a slow take-off, a tiny hesitation. Greatness is made from corrections.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENE 03: CINEMATIC SEQUENCE -->
+  <section class="cinematic" id="sequence">
+    <div class="cine-stage">
+      <figure class="cine-layer cine-a"><img src="https://unsplash.com/photos/tsL3AjezdAI/download?force=true&w=1920" alt="Close view of a skater on the ice" loading="lazy" decoding="async"></figure>
+      <div class="cine-frost" aria-hidden="true"></div>
+      <figure class="cine-layer cine-b"><img class="top" src="la2.jpg" alt="Luka Berulava and Anastasia Metelkina performing" loading="lazy" decoding="async"></figure>
+      <div class="cine-dark" aria-hidden="true"></div>
+      <p class="cine-caption cap-a">The camera moves closer. The arena disappears.</p>
+      <p class="cine-caption cap-b">Only the skaters and the ice remain.</p>
+    </div>
+  </section>
+
+  <!-- ETERI -->
+  <section class="person light" id="eteri" data-chapter="eteri">
+    <div class="person-text">
+      <p class="label dark">The coach</p>
+      <h2 class="big-title">Eteri Tutberidze</h2>
+      <p>Born in Moscow in 1974, Eteri Tutberidze is one of the best-known figure skating coaches in the world. A former skater herself, she turned to coaching and built a training group famous for producing champions in women's skating.</p>
+      <p>Her students include Yulia Lipnitskaya, Evgenia Medvedeva, Alina Zagitova and Anna Shcherbakova, and her name is closely tied to the era of technical jumps. Her family name has Georgian roots, which is one reason her team is followed with special interest in Georgia.</p>
+      <ul class="facts">
+        <li><b>Role</b> Head coach</li>
+        <li><b>Known for</b> Olympic champions</li>
+        <li><b>Base</b> Moscow</li>
+      </ul>
+    </div>
+    <div class="gallery">
+      <figure class="g-1"><img class="top" src="eteri1.jpg" alt="Eteri Tutberidze" loading="lazy" decoding="async"></figure>
+      <figure class="g-2"><img class="top" src="eteri2.jpg" alt="Eteri Tutberidze at the rink" loading="lazy" decoding="async"></figure>
+      <figure class="g-3"><img class="top" src="eteri3.jpg" alt="Eteri Tutberidze with her team" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+
+  <!-- SASHA -->
+  <section class="person dark-section reverse" id="sasha" data-chapter="sasha">
+    <div class="person-text">
+      <p class="label">The skater</p>
+      <h2 class="big-title">Alexandra Ignatova</h2>
+      <p>Alexandra "Sasha" Ignatova is a young figure skater whose story belongs to the new generation of the sport: early mornings, strict routines and a program built jump by jump.</p>
+      <p>Edit this paragraph and add the details you want: her birthplace, her coach, her best results and her favourite music.</p>
+      <ul class="facts">
+        <li><b>Discipline</b> Women's singles</li>
+        <li><b>Nickname</b> Sasha</li>
+        <li><b>Edit</b> Add your own facts</li>
+      </ul>
+    </div>
+    <div class="gallery">
+      <figure class="g-1"><img class="top" src="sasha1.jpg" alt="Alexandra Ignatova on the ice" loading="lazy" decoding="async"></figure>
+      <figure class="g-2"><img class="top" src="sasha2.jpg" alt="Alexandra Ignatova during her program" loading="lazy" decoding="async"></figure>
+      <figure class="g-3"><img class="top" src="sasha3.jpg" alt="Alexandra Ignatova after her performance" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+
+  <!-- LUKA & ANASTASIA -->
+  <section class="person light" id="duo" data-chapter="duo">
+    <div class="person-text">
+      <p class="label dark">The pair</p>
+      <h2 class="big-title">Luka Berulava &amp; Anastasia Metelkina</h2>
+      <p>Luka Berulava and Anastasia Metelkina skate as a pair for Georgia. In pairs skating, two athletes must move as one: lifts, throws and twists demand trust, timing and courage.</p>
+      <p>Together they carry the Georgian flag onto international ice, showing that Georgia's skating story is made not only by single skaters, but by teams.</p>
+      <ul class="facts">
+        <li><b>Discipline</b> Pairs</li>
+        <li><b>Represent</b> Georgia</li>
+        <li><b>Key elements</b> Lifts, throws, twists</li>
+      </ul>
+    </div>
+    <div class="gallery">
+      <figure class="g-1"><img class="top" src="la1.jpg" alt="Luka Berulava and Anastasia Metelkina" loading="lazy" decoding="async"></figure>
+      <figure class="g-2"><img class="top" src="la2.jpg" alt="Luka and Anastasia in a pairs element" loading="lazy" decoding="async"></figure>
+      <figure class="g-3"><img class="top" src="la3.jpg" alt="Luka and Anastasia after their program" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+
+  <!-- SCENE 04: TIMELINE -->
+  <section class="timeline-section" id="timeline" data-chapter="timeline">
+    <div class="timeline-pin">
+      <div class="timeline-head">
+        <p class="label">Chapter II</p>
+        <h2 class="big-title small">A decade on the ice</h2>
+      </div>
+      <div class="timeline-viewport">
+        <ol class="timeline-track" id="timelineTrack">
+          <li class="t-event">
+            <span class="t-date">2014</span>
+            <div class="t-card">
+              <div class="t-art"><img class="top" src="eteri1.jpg" alt="Eteri Tutberidze" loading="lazy" decoding="async"></div>
+              <h3>Sochi Olympics</h3>
+              <p>Yulia Lipnitskaya, a 15-year-old from Eteri's group, helps Russia win the team event and becomes a star overnight.</p>
+            </div>
+          </li>
+          <li class="t-event">
+            <span class="t-date">2016</span>
+            <div class="t-card">
+              <div class="t-art"><img src="https://unsplash.com/photos/jlKu5qub8dw/download?force=true&w=800" alt="A skater performing" loading="lazy" decoding="async"></div>
+              <h3>Medvedeva's world title</h3>
+              <p>Evgenia Medvedeva wins the World Championships in Boston and becomes one of the dominant skaters of the decade.</p>
+            </div>
+          </li>
+          <li class="t-event">
+            <span class="t-date">2018</span>
+            <div class="t-card">
+              <div class="t-art"><img class="top" src="eteri3.jpg" alt="Eteri Tutberidze with her team" loading="lazy" decoding="async"></div>
+              <h3>PyeongChang gold</h3>
+              <p>Alina Zagitova wins Olympic gold, with Evgenia Medvedeva taking silver. Both come from the same training team.</p>
+            </div>
+          </li>
+          <li class="t-event">
+            <span class="t-date">2018–19</span>
+            <div class="t-card">
+              <div class="t-art"><img src="https://unsplash.com/photos/tsL3AjezdAI/download?force=true&w=800" alt="A skater in motion" loading="lazy" decoding="async"></div>
+              <h3>The quad era begins</h3>
+              <p>Quadruple jumps arrive in women's skating, changing what judges and fans expect from a top program.</p>
+            </div>
+          </li>
+          <li class="t-event">
+            <span class="t-date">2022</span>
+            <div class="t-card">
+              <div class="t-art"><img class="top" src="la1.jpg" alt="Luka Berulava and Anastasia Metelkina" loading="lazy" decoding="async"></div>
+              <h3>Beijing Olympics</h3>
+              <p>Anna Shcherbakova wins gold and Alexandra Trusova silver. Georgia's pair, Berulava and Metelkina, also take the ice at the Games.</p>
+            </div>
+          </li>
+          <li class="t-event">
+            <span class="t-date">Today</span>
+            <div class="t-card">
+              <div class="t-art"><img class="top" src="sasha2.jpg" alt="Alexandra Ignatova" loading="lazy" decoding="async"></div>
+              <h3>A new generation</h3>
+              <p>New skaters, including those who represent Georgia, are training for their own moment under the lights.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+      <div class="t-progress" aria-hidden="true"><span id="timelineBar"></span></div>
+    </div>
+  </section>
+
+  <!-- SCENE 05: VIDEO / PHOTO SCENE -->
+  <section class="video-section" id="video">
+    <div class="video-stage">
+      <img id="videoFallback" class="video-fallback" src="https://unsplash.com/photos/tmLb1wWd9x8/download?force=true&w=1920" alt="Skaters on an ice rink" loading="lazy" decoding="async">
+      <video id="iceVideo" muted playsinline preload="metadata" aria-hidden="true">
+        <source src="ice.mp4" type="video/mp4">
+      </video>
+      <div class="video-shade"></div>
+      <p class="v-text v-1">Speed.</p>
+      <p class="v-text v-2">Edge.</p>
+      <p class="v-text v-3">Trust.</p>
+    </div>
+  </section>
+
+  <!-- SCENE 06: MAP -->
+  <section class="map-section" id="map" data-chapter="map">
+    <div class="map-intro">
+      <p class="label">Chapter III</p>
+      <h2 class="big-title small">The route of a skater</h2>
+      <p>From the training rinks of Moscow to the Olympic stages of Sochi, PyeongChang and Beijing, and back to Tbilisi. Hover, focus or click a marker.</p>
+    </div>
+    <div class="map-layout">
+      <div class="map-box">
+        <svg id="mapSvg" viewBox="0 0 800 460" role="img" aria-labelledby="mapTitle">
+          <title id="mapTitle">Schematic map of the figure skating route</title>
+          <defs>
+            <radialGradient id="glow"><stop offset="0%" stop-color="#9fe3ff" stop-opacity=".9"/><stop offset="100%" stop-color="#9fe3ff" stop-opacity="0"/></radialGradient>
+          </defs>
+          <path class="land" d="M40 120 L150 60 L300 50 L420 80 L560 60 L700 100 L760 180 L740 260 L690 330 L610 360 L520 330 L470 380 L380 350 L330 380 L250 340 L170 350 L90 300 L50 220 Z"/>
+          <path class="water" d="M250 255 Q290 235 340 250 Q360 270 330 285 Q280 290 250 255 Z"/>
+          <path class="water" d="M395 215 Q420 195 440 220 Q440 260 410 265 Q385 245 395 215 Z"/>
+          <text class="map-label" x="272" y="272">Black Sea</text>
+          <text class="map-label" x="402" y="248">Caspian</text>
+          <path class="road" d="M230 130 L330 160 L430 140 L560 170"/>
+          <path class="road" d="M330 160 L300 230 L360 300"/>
+          <path class="route r1" d="M230 130 C230 190 250 230 270 285"/>
+          <path class="route r2" d="M270 285 C300 310 330 310 365 300"/>
+          <path class="route r3" d="M230 130 C340 80 480 90 590 170"/>
+          <path class="route r4" d="M590 170 C610 190 640 200 670 215"/>
+          <g class="marker" data-map-location="moscow" tabindex="0" role="button" aria-label="Moscow">
+            <circle class="halo" cx="230" cy="130" r="28" fill="url(#glow)"/><circle cx="230" cy="130" r="8"/><text x="244" y="124">Moscow</text>
+          </g>
+          <g class="marker" data-map-location="sochi" tabindex="0" role="button" aria-label="Sochi">
+            <circle class="halo" cx="270" cy="285" r="28" fill="url(#glow)"/><circle cx="270" cy="285" r="8"/><text x="284" y="302">Sochi</text>
+          </g>
+          <g class="marker" data-map-location="tbilisi" tabindex="0" role="button" aria-label="Tbilisi">
+            <circle class="halo" cx="365" cy="300" r="28" fill="url(#glow)"/><circle cx="365" cy="300" r="8"/><text x="379" y="320">Tbilisi</text>
+          </g>
+          <g class="marker" data-map-location="beijing" tabindex="0" role="button" aria-label="Beijing">
+            <circle class="halo" cx="590" cy="170" r="28" fill="url(#glow)"/><circle cx="590" cy="170" r="8"/><text x="604" y="164">Beijing</text>
+          </g>
+          <g class="marker" data-map-location="pyeongchang" tabindex="0" role="button" aria-label="PyeongChang">
+            <circle class="halo" cx="670" cy="215" r="28" fill="url(#glow)"/><circle cx="670" cy="215" r="8"/><text x="684" y="239">PyeongChang</text>
+          </g>
+        </svg>
+        <div class="map-tooltip" id="mapTooltip" role="status" hidden></div>
+      </div>
+      <aside class="map-panel" id="mapPanel" aria-live="polite">
+        <h3 id="panelTitle">Select a place</h3>
+        <p id="panelText">Click any marker on the map to read the story of that place.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SCENE 07: COMPARISON -->
+  <section class="compare-section" id="compare">
+    <div class="compare-head">
+      <p class="label dark">Chapter IV</p>
+      <h2 class="big-title small">Before the show, after the show</h2>
+      <p>Drag the divider, or use the arrow keys.</p>
+    </div>
+    <div class="compare" id="compare-box">
+      <img class="cmp-img cmp-after" src="https://unsplash.com/photos/jlKu5qub8dw/download?force=true&w=1600" alt="A skater performing on the ice" loading="lazy" decoding="async">
+      <div class="cmp-before-wrap" id="cmpBefore">
+        <img class="cmp-img cmp-before" src="https://unsplash.com/photos/-ofOCf-jen4/download?force=true&w=1600" alt="An empty ice rink" loading="lazy" decoding="async">
+      </div>
+      <span class="cmp-label l-left">Empty rink</span>
+      <span class="cmp-label l-right">The performance</span>
+      <div class="cmp-divider" id="cmpDivider" aria-hidden="true"><span>⇆</span></div>
+      <input type="range" min="0" max="100" value="50" id="cmpRange" class="cmp-range" aria-label="Compare the empty rink and the performance">
+    </div>
+  </section>
+
+  <!-- SCENE 08: LEGACY -->
+  <section class="legacy" id="legacy">
+    <div class="legacy-hero">
+      <figure><img class="parallax" src="https://unsplash.com/photos/mqgVfrXq5oA/download?force=true&w=1920" alt="A skater holding skates at an outdoor rink" loading="lazy" decoding="async"></figure>
+      <h2 class="big-title">What the ice remembers</h2>
+    </div>
+    <div class="legacy-grid">
+      <figure class="reveal"><img class="top" src="sasha3.jpg" alt="Alexandra Ignatova" loading="lazy" decoding="async"><figcaption>Every champion once learned to stand on the ice.</figcaption></figure>
+      <figure class="reveal"><img class="top" src="la3.jpg" alt="Luka Berulava and Anastasia Metelkina" loading="lazy" decoding="async"><figcaption>Trust is built one lift at a time.</figcaption></figure>
+      <blockquote class="reveal">The ice forgets every program. Skaters never do.</blockquote>
+    </div>
+  </section>
+
+  <!-- SCENE 09: ENDING -->
+  <section class="conclusion" id="ending" data-chapter="ending">
+    <figure class="end-photo"><img class="top" src="eteri2.jpg" alt="Eteri Tutberidze at the end of a training day" loading="lazy" decoding="async"></figure>
+    <div class="end-text">
+      <h2 class="big-title">And then the lights go down.</h2>
+      <p>Somewhere a coach is already planning tomorrow's training. Somewhere in Tbilisi, a child is lacing their first pair of skates. The story of figure skating is not about who stood on the podium. It is about everyone who dared to step onto the ice.</p>
+      <p class="byline">Published as a design prototype · Interactive feature</p>
+      <ul class="related">
+        <li><a href="#eteri">Meet the coach →</a></li>
+        <li><a href="#timeline">Read the timeline again →</a></li>
+        <li><a href="#map">Follow the route →</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p><strong>Credits.</strong> Concept, design and code: your name here. Stock photographs from Unsplash (free to use under the Unsplash License), including work by Lai Man Nung and others. Built with HTML, CSS, Vanilla JavaScript and GSAP ScrollTrigger.</p>
+  <p class="muted">This is a student design prototype. Check all facts before publishing.</p>
+</footer>
+
+<audio id="ambient" loop preload="none"><source src="ambient.mp3" type="audio/mpeg"></audio>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
